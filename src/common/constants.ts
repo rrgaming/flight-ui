@@ -1,0 +1,1 @@
+export const sometingWentWrongMessage = "Something went wrong";
